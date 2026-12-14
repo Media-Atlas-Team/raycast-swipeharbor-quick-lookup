@@ -1,0 +1,72 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "swipeharbor-quick-lookup",
+  "title": "SwipeHarbor Quick Lookup",
+  "description": "Instant 9-network Domain Ad Pulse, Brand Ad Lookup, Free Funnel Audit, and Rumble VSL Transcript Search by SwipeHarbor (Media Atlas).",
+  "icon": "command-icon.png",
+  "author": "media-atlas",
+  "categories": [
+    "Web",
+    "Productivity"
+  ],
+  "license": "MIT",
+  "commands": [
+    {
+      "name": "domain-pulse",
+      "title": "Domain Ad Pulse & Brand Lookup",
+      "description": "Query SwipeHarbor Domain Pulse and launch Brand Ad Lookup for any competitor domain",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "domain",
+          "type": "text",
+          "placeholder": "competitor.com",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "funnel-audit",
+      "title": "Run Free Funnel Audit",
+      "description": "Open SwipeHarbor's free landing page funnel performance audit in 2 keystrokes",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "placeholder": "https://example.com/offer",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "vsl-search",
+      "title": "Search Rumble VSL Transcripts",
+      "description": "Search spoken Rumble VSL hooks and transcripts in SwipeHarbor",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "joint pain, testosterone, crypto...",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.93.0"
+  },
+  "devDependencies": {
+    "@raycast/eslint-config": "^1.0.11",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.8.0"
+  },
+  "scripts": {
+    "build": "ray build -e dist",
+    "dev": "ray develop",
+    "lint": "ray lint",
+    "test": "NODE_OPTIONS=--max-old-space-size=512 node --test test.mjs"
+  }
+}
